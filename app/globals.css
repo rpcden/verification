@@ -1,0 +1,7 @@
+@import "tailwindcss";
+:root{--bg:#04100b;--em:#34d399}
+body{background:radial-gradient(60rem 40rem at 50% -10%,#0d3b2a 0%,transparent 60%),var(--bg);color:#e8f5ee;min-height:100dvh;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+.glass{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(12px);border-radius:1.25rem}
+.btn{display:block;width:100%;min-height:56px;border-radius:1rem;background:linear-gradient(135deg,#34d399,#059669);color:#022c1c;font-weight:700;font-size:1.05rem}
+:focus-visible{outline:2px solid var(--em);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
